@@ -4,7 +4,7 @@ import SearchBox from '@/components/SearchBox/SearchBox';
 import Pagination from '@/components/Pagination/Pagination';
 import Modal from '@/components/Modal/Modal';
 import type { NewNote } from '@/types/note';
-import { createNote, deleteNote, fetchNotes, PER_PAGE } from '@/lib/noteService';
+import { createNote, deleteNote, fetchNotes, PER_PAGE } from '@/lib/api';
 import css from './page.module.css';
 import { useState } from 'react';
 import NoteForm from '@/components/NoteForm/NoteForm';

@@ -1,6 +1,6 @@
 'use client';
 
-import { fetchNoteById } from '@/lib/noteService';
+import { fetchNoteById } from '@/lib/api';
 import css from './NoteDetails.module.css';
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
