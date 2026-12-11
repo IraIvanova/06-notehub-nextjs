@@ -1,6 +1,6 @@
 import { dehydrate, HydrationBoundary, QueryClient } from '@tanstack/react-query';
 import NotesClient from '@/app/notes/Notes.client';
-import { fetchNotes, PER_PAGE } from '@/lib/noteService';
+import { fetchNotes, PER_PAGE } from '@/lib/api';
 
 export default async function Notes() {
   const queryClient = new QueryClient();
